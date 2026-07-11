@@ -17,7 +17,7 @@
 
 I'm a junior backend and AI developer focused on building APIs, automation workflows and applied AI systems.
 
-I have trained and worked with classical machine learning and deep learning models, including decision trees, random forests, SVM, KNN, RNNs and transformer-based architectures. I also build RAG pipelines, AI agents and LLM-based tools using Python, FastAPI, Pydantic, Ollama and vector databases.
+I have worked with classical machine learning and deep learning models, including decision trees, random forests, SVM, KNN, RNNs and transformer-based architectures. I also build RAG pipelines, AI agents and LLM-based tools using Python, FastAPI, Pydantic, Ollama and vector databases.
 
 My backend stack includes TypeScript, Node.js, Express, Python, FastAPI, PostgreSQL, MySQL and Docker. I like building complete systems that connect backend services, databases, automation workflows, infrastructure and AI components.
 
@@ -67,76 +67,31 @@ My backend stack includes TypeScript, Node.js, Express, Python, FastAPI, Postgre
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/n8n-FF6C37?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberry-pi&logoColor=white" alt="Raspberry Pi">
   <img src="https://img.shields.io/badge/Portainer-13BEF9?style=flat-square&logo=portainer&logoColor=white" alt="Portainer">
+  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberry-pi&logoColor=white" alt="Raspberry Pi">
 </p>
 
 ---
 
-### Featured projects
+### Main work
 
-#### FriendsGo — Full-stack social network
+Pinned repositories below include projects related to backend development, real-time systems, applied AI, vector search, automation and infrastructure.
 
-Real-time social network with posts, comments, friends, private chat and random video calls.
+Current focus:
 
-- Backend architecture with Node.js, Express, TypeScript and PostgreSQL.
-- Real-time features with Socket.IO.
-- WebRTC video calls using custom STUN/TURN infrastructure.
-- JWT authentication, security middleware and integration testing.
-- Frontend built with Remix, React and Tailwind CSS.
-
-[Repository](https://github.com/SoyManoolo/M12)
-
----
-
-#### LookR — AI fashion search and recommendation system
-
-AI-powered fashion search system using multimodal embeddings and vector search.
-
-- FastAPI backend.
-- CLIP-based visual embeddings.
-- Sentence Transformers for semantic search.
-- Pinecone vector database.
-- Ollama and PydanticAI agent integration.
-- Text, image and hybrid search workflows.
-
-[Repository](https://github.com/SoyManoolo/LookR-ProyectoIA)
-
----
-
-#### JobAgent — Local job application automation system
-
-Local automation system designed to process job offers and assist with manual job applications.
-
-- FastAPI backend for business logic and offer state management.
-- n8n workflows for orchestration, scheduled tasks and notifications.
-- Playwright-based scraping and form automation.
-- Local LLM integration with Ollama.
-- CV/profile matching and AI-assisted response generation.
-
-[Repository](https://github.com/SoyManoolo/JobAgent)
-
----
-
-#### Homelab & self-hosting
-
-Personal infrastructure for self-hosting, networking and automation.
-
-- Docker and Portainer-based services.
-- Raspberry Pi and mini PC setup.
-- Nginx reverse proxy.
-- Pi-hole DNS filtering.
-- Private networking with Tailscale/Headscale.
-- n8n automation workflows.
+- Building backend services with FastAPI, Node.js and Express.
+- Creating AI-powered tools using ML/DL, RAG pipelines, agents and local LLMs.
+- Automating workflows with n8n, Playwright and scheduled jobs.
+- Improving my homelab before creating a dedicated infrastructure repository.
 
 ---
 
 ### Currently working on
 
-- Improving my local job application automation system with FastAPI, n8n, Playwright and Ollama.
-- Expanding my homelab with better backups, monitoring and service organization.
-- Building stronger backend and applied AI projects.
-- Improving my knowledge of ML/DL systems, RAG pipelines and AI agents.
+- Local job application automation system with FastAPI, n8n, Playwright and Ollama.
+- Homelab improvements: backups, monitoring, service organization and documentation.
+- Stronger backend and applied AI portfolio projects.
+- Better ML/DL, RAG and agent-based systems.
 
 ---
 
