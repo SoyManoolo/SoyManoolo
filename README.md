@@ -7,6 +7,7 @@ Most of my open source work is about starting products faster and working well w
 ## What I'm building
 
 **[create-my-saas](https://github.com/LAKBAST/create-my-saas)** · [docs](https://createmysaas.dev/) · [npm](https://www.npmjs.com/package/@lakbast/create-my-saas)
+
 A CLI that starts a SaaS from versioned templates. Pick a FastAPI, NestJS or Fastify backend and a Next.js, React Router or Astro frontend, and it checks that they fit together before writing any files.
 
 ```sh
@@ -14,6 +15,7 @@ npx @lakbast/create-my-saas@latest my-saas --backend nestjs --frontend nextjs
 ```
 
 **[portable-context](https://github.com/LAKBAST/portable-context)**
+
 One private git repo that gives Claude Code, Codex and Antigravity the same context on every device. No npm dependencies.
 
 ## Earlier projects
